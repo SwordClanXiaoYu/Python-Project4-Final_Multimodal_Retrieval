@@ -1,0 +1,14 @@
+# 超过 GitHub 单文件 100 MB 上限的压缩包与权重文件
+project4-学生版.zip
+project4-multimodal-student/openclip.npz
+
+# 课程资料、报告与本地提交整理目录（不上传至 GitHub）
+04-Final-Multimodal-Retrieval.pptx
+项目提交要求.png
+report/
+sub/
+*.mp4
+
+# Python 缓存
+__pycache__/
+*.py[cod]
