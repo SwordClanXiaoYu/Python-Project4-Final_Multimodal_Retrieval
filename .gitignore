@@ -12,3 +12,10 @@ sub/
 # Python 缓存
 __pycache__/
 *.py[cod]
+
+# Local Web runtime and bundles
+.web-env/
+project4-multimodal-student/web_gallery/
+project4-multimodal-student/启动网页.cmd
+*-log.txt
+Proj4-Web.zip
