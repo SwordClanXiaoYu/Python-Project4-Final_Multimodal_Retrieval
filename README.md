@@ -34,7 +34,7 @@ python web.py
 | `web.py`、`index.html` | FastAPI 提供检索和图库管理接口，浏览器用原生 JavaScript 绘制可交互排名 |
 | `test.py`、`demo_data/` | 命令行入口、10 组图文样例和 FP32 参考向量 |
 
-实验直接使用课程提供的预训练权重，全程不更新参数。Web 界面的搜索框和加载动效参考 [BoardUI](https://github.com/BoardUI/boardui)。Web 代码、界面调试与说明文档使用 Codex 辅助完成。
+实验直接使用课程提供的预训练权重，全程不更新参数。Web 代码、界面调试与说明文档使用 Codex 辅助完成。
 
 ## 命令行校验
 
@@ -62,3 +62,7 @@ python -B test.py --interactive
 - **参考向量对齐**：图像与文本编码输出均通过 FP32 参考值容差校验（绝对容差 $5\times10^{-5}$，相对容差 $5\times10^{-4}$）。
 - **对称对比损失**：`symmetric CLIP loss = 1.2921942248535493e-05`。
 - **十案例双向检索**：10 组精选样例全部通过（`Passed 10/10 curated examples; 10 candidates`），其中文搜图与图搜文首位命中均为 `5/5`。该结果用于核对代码实现，不代表模型在完整数据集上的泛化准确率。
+
+## 致谢
+
+感谢 [BoardUI](https://github.com/BoardUI/boardui) 团队公开组件源码和交互示例。Frame 的统一搜索框借鉴了 BoardUI 的输入组件，搜索时沿边框流动的光带参考了 Composer Loader。按钮反馈和下拉菜单的展开动效也受到了 BoardUI 的启发。这里用原生 HTML、CSS、SVG 和 JavaScript 实现了这些交互。
